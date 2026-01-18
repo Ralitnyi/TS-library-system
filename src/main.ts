@@ -1,5 +1,5 @@
-import { Library } from "./library";
-import { Book } from "./book";
+import { Library } from "./library.ts";
+import { Book } from "./book.ts";
 
 const library = new Library();
 
